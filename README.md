@@ -23,4 +23,4 @@ Backup DNS records (A, AAAA, MX, TXT, NS, CNAME) for any domain.
 - GitHub Actions enabled 
 
 ## Workflow Status
-- 🔄 Last Run: 2026-11-07 20:39 UTC
+- 🔄 Last Run: 2026-12-08 05:32 UTC
